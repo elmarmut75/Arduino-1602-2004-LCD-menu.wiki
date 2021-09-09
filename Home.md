@@ -73,13 +73,18 @@ MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer 
 
 ### Print2LCD function
 `void Print2LCD() {` // function is called periodically when the menu is inactive (after 30 sec. since last key input - parameter of MyMenu.begin method)
+
 `lcd.clear();`
+
 `lcd.setCursor(0,0);`
+
 `lcd.print("LCD Text in sleep-mode");`
+
 `}`
 
 ### Menu_Off function
 `void Menu_Off() {` // function is called once when LCD backlight is switched off (after 5 min. since last key input - parameter of MyMenu.begin method)
+
 `}`
 
 ### Running menu
