@@ -11,6 +11,9 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 ### Define type of menu control
 > MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, binary_pin_up, binary_pin_down, binary_pin_left, binary_pin_right)
+
 `MyMenu.key_input(1, 1, 40, 160, 10, 250);` //analog keypad on A1 pin; up, down, left, right represents value on analog input pin when you press corresponding key on keypad [0-1024]
+
 `MyMenu.key_input(0, 0, 3, 4, 5, 2);` //digital keypad pins 3 up, 4 down, 5 left, 2 right
+
 `MyMenu.key_input(0, 0, 2, 3, 4, 4);` //rotary encoder pins 2 CLK, 3 DT, 4 SW
