@@ -57,4 +57,4 @@ MyMenu.add_event(unsigned long _event_time, byte _event_text_id, float event_var
 
 ` MyMenu.add_event(1557297120, 3, 532);` //creates event with time stamp 8. May 2019 6:32:00, description "Event text" and value 532
 
-> time stamp is in standard unix time format (number of seconds since 1.1.1970 00:00:00)
+// time stamp is in standard unix time format (number of seconds since 1.1.1970 00:00:00)
