@@ -2,6 +2,12 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 # Menu basic usage
 
+### Storing menu texts to the program memory
+`const char t00[] PROGMEM = "Menu item 1";`
+`const char t01[] PROGMEM = "Menu item 2";`
+`const char t02[] PROGMEM = "Submenu item 1";`
+`const char* const tt[] PROGMEM = {t00, t01, t02};`
+
 ### Define new instance MyMenu class
 `Menu MyMenu;`
 ### Menu object initialization
@@ -17,3 +23,8 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 `MyMenu.key_input(0, 0, 3, 4, 5, 2);` //digital keypad pins 3 up, 4 down, 5 left, 2 right
 
 `MyMenu.key_input(0, 0, 2, 3, 4, 4);` //rotary encoder pins 2 CLK, 3 DT, 4 SW
+
+### Menu item creation
+> MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional))
+
+`MyMenu.add_menu_item(-1,0,0);` //creates  
