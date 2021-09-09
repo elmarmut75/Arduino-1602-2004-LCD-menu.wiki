@@ -12,6 +12,9 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `#include "CMenu_I2C.h"` //Read the Menu library
 
+### Define new instance MyMenu class
+`Menu MyMenu;`
+
 ### Storing menu texts to the program memory
 `const char t00[] PROGMEM = "Menu item 1";`
 
@@ -32,8 +35,6 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `lcd.backlight();`
 
-### Define new instance MyMenu class
-`Menu MyMenu;`
 ### Menu object initialization
 MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], off_time[min.] (255=off), LCD_columns, LCD_rows, date_format [1:DD.MM.YY, 0:MM.DD.YY], max_events [0..50])
 
