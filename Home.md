@@ -9,7 +9,9 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `const char t02[] PROGMEM = "Submenu item 1";`
 
-`const char* const tt[] PROGMEM = {t00, t01, t02};`
+`const char t03[] PROGMEM = "Event text";`
+
+`const char* const tt[] PROGMEM = {t00, t01, t02, t03};`
 
 ### Define new instance MyMenu class
 `Menu MyMenu;`
@@ -18,7 +20,7 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `MyMenu.begin(lcd, tt, 500, 30, 5, 16, 2, 1, 0);`
 
-### Define type of menu control
+### Menu control type definition
 > MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, pin_up, pin_down, pin_left, pin_right)
 
 `MyMenu.key_input(1, 1, 40, 160, 10, 250);` //analog keypad on A1 pin; up, down, left, right represents value on analog input pin when you press corresponding key on keypad [0-1024]
@@ -36,3 +38,8 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 `byte item2_id = MyMenu.add_menu_item(-1,0,1);` //creates menu item with text "Menu item 2" in the root menu level
 
 `MyMenu.add_menu_item(item1_id,0,2);`           //creates submenu of "Menu item 1" with text "Submenu item 1"
+
+### Creation of the Events
+> MyMenu.add_event(unsigned long _event_time, byte _event_text_id, float event_var);
+
+` MyMenu.add_event(1557297120, 3, 532);` //creates event with timestamp 8. May 2019 6:32:00, description "Event text" and value 532
