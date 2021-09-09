@@ -37,7 +37,7 @@ MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, pin_up, pin_down, p
 ### Menu item creation
 MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional))
  
-For root menu - parent_id = -1
+//For root menu - parent_id = -1
 
 `byte item1_id = MyMenu.add_menu_item(-1,0,0);` //creates menu item with text "Menu item 1" in the root menu level
 
