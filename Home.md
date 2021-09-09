@@ -18,13 +18,12 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 ### Menu object initialization
 MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], off_time[min.] (255=off), LCD_columns, LCD_rows, date_format [1:DD.MM.YY, 0:MM.DD.YY], max_events [0..50])
 
+`LiquidCrystal_I2C lcd(0x3f, 16, 2);` // Create instance of LiquidCrystal_I2C class. I2C address of the LCD display is 0x3f
+
 `MyMenu.begin(lcd, tt, 500, 30, 5, 16, 2, 1, 0);`
 
 Example: refresh_time = 500ms, sleep_time = 30 sec. (function Menu_Off is called), off_time = 5 min. (display is switched off), LCD have 16 columns, LCD have 2 rows, date_format is "DD.MM.YY", event table have 0 rows = not used`
 
-lcd is instance LiquidCrystal_I2C class:`
-
-`LiquidCrystal_I2C lcd(0x3f, 16, 2);` // I2C address of the LCD display is 0x3f
 
 ### Menu control type definition
 MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, pin_up, pin_down, pin_left, pin_right)
