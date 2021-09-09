@@ -12,6 +12,12 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `#include "CMenu_I2C.h"` //Read the Menu library
 
+`const String On_label  = "ON ";`       //set on/off labels string for menu dialog
+
+`const String Off_label = "OFF";`       //set on/off labels string for menu dialog
+
+`const String New_val   = "Enter:";`    //set input label string for menu dialog
+
 ### Storing menu texts to the program memory
 `const char t00[] PROGMEM = "Menu item 1";`
 
