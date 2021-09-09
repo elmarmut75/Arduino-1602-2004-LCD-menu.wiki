@@ -28,6 +28,9 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 `MyMenu.key_input(0, 0, 2, 3, 4, 4);` //rotary encoder pins 2 CLK, 3 DT, 4 SW
 
 ### Menu item creation
-> MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional))
+> MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional)) 
+> For root menu - parent_id = -1
 
-`MyMenu.add_menu_item(-1,0,0);` //creates  
+`byte item1_id = MyMenu.add_menu_item(-1,0,0);` //creates menu item with text "Menu item 1" in the root menu level
+`byte item2_id = MyMenu.add_menu_item(-1,0,1);` //creates menu item with text "Menu item 2" in the root menu level
+`MyMenu.add_menu_item(item1_id,0,2);`           //creates submenu of "Menu item 1" with text "Submenu item 1"
