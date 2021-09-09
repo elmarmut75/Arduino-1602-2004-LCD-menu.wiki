@@ -32,5 +32,7 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 > For root menu - parent_id = -1
 
 `byte item1_id = MyMenu.add_menu_item(-1,0,0);` //creates menu item with text "Menu item 1" in the root menu level
+
 `byte item2_id = MyMenu.add_menu_item(-1,0,1);` //creates menu item with text "Menu item 2" in the root menu level
+
 `MyMenu.add_menu_item(item1_id,0,2);`           //creates submenu of "Menu item 1" with text "Submenu item 1"
