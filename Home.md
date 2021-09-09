@@ -39,6 +39,13 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `MyMenu.add_menu_item(item1_id,0,2);`           //creates submenu of "Menu item 1" with text "Submenu item 1"
 
+### Running menu
+`void loop() {`
+
+`MyMenu.draw();`
+
+`}`
+
 ### Creation of the Events
 > MyMenu.add_event(unsigned long _event_time, byte _event_text_id, float event_var);
 
