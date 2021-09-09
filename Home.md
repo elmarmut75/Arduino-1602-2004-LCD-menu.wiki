@@ -12,9 +12,6 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `#include "CMenu_I2C.h"` //Read the Menu library
 
-### Define new instance MyMenu class
-`Menu MyMenu;`
-
 ### Storing menu texts to the program memory
 `const char t00[] PROGMEM = "Menu item 1";`
 
@@ -27,6 +24,9 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 `const char* const tt[] PROGMEM = {t00, t01, t02, t03};`
 
 `LiquidCrystal_I2C lcd(0x3f, 16, 2);` // Create instance of LiquidCrystal_I2C class. I2C address of the LCD display is 0x3f
+
+### Define new instance MyMenu class
+`Menu MyMenu;`
 
 ### Setup section
 `void setup() {`
