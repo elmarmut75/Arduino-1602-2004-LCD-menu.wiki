@@ -4,8 +4,11 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 ### Storing menu texts to the program memory
 `const char t00[] PROGMEM = "Menu item 1";`
+
 `const char t01[] PROGMEM = "Menu item 2";`
+
 `const char t02[] PROGMEM = "Submenu item 1";`
+
 `const char* const tt[] PROGMEM = {t00, t01, t02};`
 
 ### Define new instance MyMenu class
