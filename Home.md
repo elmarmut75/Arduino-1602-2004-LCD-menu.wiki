@@ -22,7 +22,7 @@ MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], 
 
 `MyMenu.begin(lcd, tt, 500, 30, 5, 16, 2, 1, 0);`
 
-Example: refresh_time = 500ms, sleep_time = 30 sec. (function Menu_Off is called), off_time = 5 min. (display is switched off), LCD have 16 columns, LCD have 2 rows, date_format is "DD.MM.YY", event table have 0 rows = not used`
+Example: refresh_time = 500ms, sleep_time = 30 sec. (function Menu_Off is called), off_time = 5 min. (display is switched off), LCD have 16 columns, LCD have 2 rows, date_format is "DD.MM.YY", event table has 0 rows = not used`
 
 
 ### Menu control type definition
