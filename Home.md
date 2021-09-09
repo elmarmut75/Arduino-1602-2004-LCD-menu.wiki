@@ -16,7 +16,7 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 ### Define new instance MyMenu class
 `Menu MyMenu;`
 ### Menu object initialization
-> MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], off_time[min.] (255=off), LCD_columns, LCD_rows, date_format [1:DD.MM.YY, 0:MM.DD.YY], max_events [0..50])
+MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], off_time[min.] (255=off), LCD_columns, LCD_rows, date_format [1:DD.MM.YY, 0:MM.DD.YY], max_events [0..50])
 
 `MyMenu.begin(lcd, tt, 500, 30, 5, 16, 2, 1, 0);`
 
@@ -27,7 +27,7 @@ lcd is instance LiquidCrystal_I2C class:`
 `LiquidCrystal_I2C lcd(0x3f, 16, 2);` // I2C address of the LCD display is 0x3f
 
 ### Menu control type definition
-> MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, pin_up, pin_down, pin_left, pin_right)
+MyMenu.key_input(input_type[0:binary, 1:analog], analog_pin, pin_up, pin_down, pin_left, pin_right)
 
 `MyMenu.key_input(1, 1, 40, 160, 10, 250);` //analog keypad on A1 pin; up, down, left, right represents value on analog input pin when you press corresponding key on keypad [0-1024]
 
@@ -36,9 +36,9 @@ lcd is instance LiquidCrystal_I2C class:`
 `MyMenu.key_input(0, 0, 2, 3, 4, 4);` //rotary encoder pins 2 CLK, 3 DT, 4 SW
 
 ### Menu item creation
-> MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional))
+MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer (optional), var_type (optional))
  
-> For root menu - parent_id = -1
+For root menu - parent_id = -1
 
 `byte item1_id = MyMenu.add_menu_item(-1,0,0);` //creates menu item with text "Menu item 1" in the root menu level
 
@@ -54,7 +54,7 @@ lcd is instance LiquidCrystal_I2C class:`
 `}`
 
 ### Creation of the Events
-> MyMenu.add_event(unsigned long _event_time, byte _event_text_id, float event_var);
+MyMenu.add_event(unsigned long _event_time, byte _event_text_id, float event_var);
 
 ` MyMenu.add_event(1557297120, 3, 532);` //creates event with time stamp 8. May 2019 6:32:00, description "Event text" and value 532
 
