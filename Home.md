@@ -3,8 +3,11 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 # Menu basic usage
 
 `#include <Time.h>`               //time library used for handling with datetime variables type
+
 `#include <TimeLib.h>`            //time library used for handling with datetime variables type
+
 `#include <Wire.h>`               //I2C communication library 
+
 `#include <LiquidCrystal_I2C.h>`  //LCD display library
 
 ### Storing menu texts to the program memory
