@@ -26,6 +26,10 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 ### Define new instance MyMenu class
 `void setup() {`
 
+`lcd.init();`
+
+`lcd.backlight();`
+
 `Menu MyMenu;`
 ### Menu object initialization
 MyMenu.begin(LCD_object, PROGMEM_text_table, refresh_time_[ms], sleep_time [s], off_time[min.] (255=off), LCD_columns, LCD_rows, date_format [1:DD.MM.YY, 0:MM.DD.YY], max_events [0..50])
@@ -56,6 +60,8 @@ MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer 
 `byte item2_id = MyMenu.add_menu_item(-1,0,1);` //creates menu item with text "Menu item 2" in the root menu level
 
 `MyMenu.add_menu_item(item1_id,0,2);`           //creates submenu of "Menu item 1" with text "Submenu item 1"
+
+`}` // setup section end
 
 ### Running menu
 `void loop() {`
