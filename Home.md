@@ -10,6 +10,8 @@ Welcome to the Arduino-1602-2004-LCD-menu wiki!
 
 `#include <LiquidCrystal_I2C.h>`  //LCD display library
 
+`#include "CMenu_I2C.h"` //Read the Menu library
+
 ### Storing menu texts to the program memory
 `const char t00[] PROGMEM = "Menu item 1";`
 
