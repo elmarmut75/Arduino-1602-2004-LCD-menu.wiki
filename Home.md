@@ -83,7 +83,7 @@ MyMenu.add_menu_item(parent_id, action_type, text_table_index, variable_pointer 
 `}`
 
 ### Menu_Off function
-`void Menu_Off() {` // function is called once when LCD backlight is switched off (after 5 min. since last key input - parameter of MyMenu.begin method)
+`void Menu_Off() {` // function is called when you exit menu (using back button or by inactivity).
 
 `}`
 
